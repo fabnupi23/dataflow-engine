@@ -1,0 +1,43 @@
+# Local stack: PostgreSQL plus a one-shot DataFlow job that runs the demo pipelines.
+# Secrets come from the shell or `.env` (see .env.example); none are hard-coded.
+#
+#   docker compose up -d db
+#   docker compose run --rm dataflow                     # default: the three demo pipelines
+#   docker compose run --rm dataflow runs                # run history
+#   docker compose run --rm dataflow show <run-id>
+#   docker compose run --rm --entrypoint tar dataflow -C /app -c reports | tar -x   # copy reports out
+services:
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_DB: dataflow
+      POSTGRES_USER: dataflow
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    ports:
+      - "127.0.0.1:5433:5432"   # local-only, for inspecting the warehouse with psql or a BI tool
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U dataflow -d dataflow"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  dataflow:
+    build: .
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DATAFLOW_DATABASE_URL: postgresql+psycopg://dataflow:${POSTGRES_PASSWORD}@db:5432/dataflow
+      DATAFLOW_LOG_JSON: "true"
+    volumes:
+      # Named volumes keep the image's non-root ownership (bind mounts would be root-owned).
+      - output:/app/output
+      - reports:/app/reports
+    profiles: ["job"]
+
+volumes:
+  pgdata:
+  output:
+  reports:
