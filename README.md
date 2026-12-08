@@ -317,7 +317,7 @@ mypy src tests
 pip-audit
 ```
 
-- **128 tests pass, with 99.45% line and branch coverage** (the CI gate is 90%).
+- **129 tests pass, with 99.45% line and branch coverage** (the CI gate is 90%).
 - Unit tests cover:
   - specification validation;
   - every transformation step, including the cast edge cases;

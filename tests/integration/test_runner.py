@@ -1,6 +1,7 @@
 """End-to-end runs against PostgreSQL, using the bundled sample data and pipelines."""
 
 import json
+import logging
 import uuid
 from pathlib import Path
 from typing import Any
@@ -8,6 +9,7 @@ from typing import Any
 import pytest
 from sqlalchemy import Engine, text
 
+from dataflow.core.logging import JsonFormatter
 from dataflow.pipeline.loader import LoadedPipeline, load_pipeline
 from dataflow.pipeline.runner import PipelineRunner
 from dataflow.tracking.models import PipelineRun, RunStatus
@@ -226,3 +228,29 @@ class TestTrackerQueries:
         assert tracker.find_run("abc") is None  # too short
         assert tracker.find_run("zzzzzzzz") is None  # not hex
         assert tracker.find_run(str(uuid.uuid4())) is None
+
+
+def test_runs_with_verbose_structured_logging(runner):
+    """Every log call must build a valid record (reserved LogRecord keys would raise)."""
+    lines: list[str] = []
+
+    class Capture(logging.Handler):
+        def emit(self, record: logging.LogRecord) -> None:
+            lines.append(self.format(record))
+
+    handler = Capture()
+    handler.setFormatter(JsonFormatter())
+    root = logging.getLogger()
+    previous = root.level
+    root.addHandler(handler)
+    root.setLevel(logging.DEBUG)
+    try:
+        result = runner.run(load_pipeline(PIPELINES / "customers_etl.yml"), dry_run=True)
+    finally:
+        root.removeHandler(handler)
+        root.setLevel(previous)
+    assert result.succeeded, result.error
+    records = [json.loads(line) for line in lines]
+    steps = [r for r in records if r["message"] == "step_finished"]
+    assert [r["step"] for r in steps][:2] == ["source (json)", "strip_whitespace"]
+    assert {r["run_id"] for r in steps} == {str(result.run_id)}

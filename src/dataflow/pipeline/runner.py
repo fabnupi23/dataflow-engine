@@ -103,7 +103,13 @@ class PipelineRunner:
             self.tracker.record_step(ctx.run_id, **record)
             logger.info(
                 "step_finished",
-                extra={k: record[k] for k in ("stage", "name", "succeeded", "rows_out")},
+                # "name" is a reserved LogRecord attribute, so the step name is logged as "step".
+                extra={
+                    "stage": stage,
+                    "step": name,
+                    "succeeded": record["succeeded"],
+                    "rows_out": record["rows_out"],
+                },
             )
 
     # -------------------------------------------------------------- stages
