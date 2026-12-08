@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ report.pipeline }} · run {{ report.run_id[:8] }} · DataFlow report</title>
+<style>
+  :root { --ok: #1a7f37; --warn: #9a6700; --bad: #cf222e; --muted: #57606a; --line: #d0d7de; }
+  * { box-sizing: border-box; }
+  body { font: 14px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; color: #1f2328;
+         max-width: 1100px; margin: 0 auto; padding: 32px 20px; }
+  h1 { font-size: 22px; margin: 0 0 4px; }
+  h2 { font-size: 16px; margin: 32px 0 8px; border-bottom: 1px solid var(--line); padding-bottom: 4px; }
+  .muted { color: var(--muted); }
+  .badge { display: inline-block; padding: 1px 8px; border-radius: 10px; font-size: 12px;
+           font-weight: 600; color: #fff; }
+  .succeeded, .none { background: var(--ok); } .failed { background: var(--bad); }
+  .warned, .quarantined { background: var(--warn); } .running { background: var(--muted); }
+  .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin-top: 16px; }
+  .tile { border: 1px solid var(--line); border-radius: 6px; padding: 10px 12px; }
+  .tile b { display: block; font-size: 20px; font-variant-numeric: tabular-nums; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { background: #f6f8fa; font-weight: 600; }
+  td.num { text-align: right; font-variant-numeric: tabular-nums; }
+  code { font-size: 12px; background: #f6f8fa; padding: 1px 4px; border-radius: 4px; word-break: break-word; }
+  .error { border: 1px solid var(--bad); background: #ffebe9; border-radius: 6px; padding: 10px 12px; margin-top: 16px; white-space: pre-wrap; }
+</style>
+</head>
+<body>
+<h1>{{ report.pipeline }} <span class="badge {{ report.status }}">{{ report.status }}</span>{% if report.dry_run %} <span class="badge running">dry run</span>{% endif %}</h1>
+<div class="muted">{{ report.description }}</div>
+<div class="muted">Run <code>{{ report.run_id }}</code> · {{ report.mode | upper }} · started {{ report.started_at }} · {{ report.duration_ms }} ms · DataFlow Engine {{ report.version }}</div>
+
+{% if report.error %}<div class="error"><b>Failed during {{ report.failed_stage }}:</b> {{ report.error }}</div>{% endif %}
+
+<div class="tiles">
+  <div class="tile"><span class="muted">Rows extracted</span><b>{{ report.rows.extracted if report.rows.extracted is not none else "—" }}</b></div>
+  <div class="tile"><span class="muted">Rows rejected</span><b>{{ report.rows.rejected if report.rows.rejected is not none else "—" }}</b></div>
+  <div class="tile"><span class="muted">Rows loaded</span><b>{{ report.rows.loaded if report.rows.loaded is not none else "—" }}</b></div>
+  <div class="tile"><span class="muted">Checks passed</span><b>{{ report.checks | selectattr("passed") | list | length }} / {{ report.checks | length }}</b></div>
+</div>
+{% if report.rejected_path %}<p class="muted">Rejected rows were written to <code>{{ report.rejected_path }}</code>.</p>{% endif %}
+
+<h2>Data quality checks</h2>
+{% if report.checks %}
+<table>
+  <tr><th>Check</th><th>Severity</th><th>Result</th><th class="num">Failed rows</th><th>Details</th></tr>
+  {% for c in report.checks %}
+  <tr>
+    <td><code>{{ c.name }}</code></td>
+    <td>{{ c.severity }}</td>
+    <td><span class="badge {{ c.action }}">{{ "passed" if c.passed else c.action }}</span></td>
+    <td class="num">{{ c.failed_rows }}</td>
+    <td>{% for k, v in c.details.items() %}<div><span class="muted">{{ k }}:</span> <code>{{ v }}</code></div>{% endfor %}</td>
+  </tr>
+  {% endfor %}
+</table>
+{% else %}<p class="muted">No checks configured.</p>{% endif %}
+
+<h2>Steps</h2>
+<table>
+  <tr><th>#</th><th>Stage</th><th>Step</th><th class="num">Rows in</th><th class="num">Rows out</th><th class="num">ms</th><th>Details</th></tr>
+  {% for s in report.steps %}
+  <tr>
+    <td>{{ s.ordinal }}</td><td>{{ s.stage }}</td>
+    <td>{{ s.name }}{% if not s.succeeded %} <span class="badge failed">failed</span>{% endif %}</td>
+    <td class="num">{{ s.rows_in if s.rows_in is not none else "" }}</td>
+    <td class="num">{{ s.rows_out if s.rows_out is not none else "" }}</td>
+    <td class="num">{{ s.duration_ms }}</td>
+    <td>{% if s.error %}<code>{{ s.error }}</code>{% endif %}{% for k, v in s.details.items() %}<div><span class="muted">{{ k }}:</span> <code>{{ v }}</code></div>{% endfor %}</td>
+  </tr>
+  {% endfor %}
+</table>
+
+<h2>Output profile</h2>
+{% if report.profile %}
+<table>
+  <tr><th>Column</th><th>Type</th><th class="num">Nulls</th><th class="num">Null %</th><th class="num">Distinct</th><th>Min</th><th>Max</th><th>Mean / top values</th></tr>
+  {% for p in report.profile %}
+  <tr>
+    <td><code>{{ p.column }}</code></td><td>{{ p.dtype }}</td>
+    <td class="num">{{ p.nulls }}</td><td class="num">{{ p.null_pct }}</td><td class="num">{{ p.distinct }}</td>
+    <td>{{ p.min if p.min is defined else "" }}</td><td>{{ p.max if p.max is defined else "" }}</td>
+    <td>{% if p.mean is defined %}{{ p.mean }}{% elif p.top_values is defined %}{% for t in p.top_values %}<div><code>{{ t.value }}</code> × {{ t.count }}</div>{% endfor %}{% endif %}</td>
+  </tr>
+  {% endfor %}
+</table>
+{% else %}<p class="muted">No output data (the run stopped before transformation finished).</p>{% endif %}
+</body>
+</html>
