@@ -1,0 +1,48 @@
+# ELT: load the cleaned warehouse tables into DuckDB, model them in SQL and publish a mart.
+name: daily_sales
+description: Daily revenue per country from completed orders (sales mart).
+mode: elt
+
+sources:
+  orders:
+    type: postgres
+    table: orders
+  customers:
+    type: postgres
+    table: customers
+
+models:
+  - name: completed_orders
+    sql: |
+      SELECT o.*, coalesce(c.country, 'UNKNOWN') AS country
+      FROM orders AS o
+      LEFT JOIN customers AS c USING (customer_id)
+      WHERE o.status = 'completed'
+  - name: daily_sales
+    sql: |
+      SELECT
+        order_date,
+        country,
+        count(*)                 AS orders,
+        sum(quantity)::BIGINT    AS units,
+        round(sum(total), 2)     AS revenue,
+        round(avg(total), 2)     AS avg_order_value
+      FROM completed_orders
+      GROUP BY order_date, country
+      ORDER BY order_date, country
+
+quality:
+  - type: unique
+    columns: [order_date, country]
+  - type: not_null
+    column: order_date
+  - type: range
+    column: revenue
+    min: 0
+  - type: row_count
+    min: 1
+
+sink:
+  type: postgres
+  table: daily_sales
+  mode: replace

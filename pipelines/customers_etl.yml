@@ -1,0 +1,60 @@
+# ETL: clean the customer master data export (JSON Lines) and replace warehouse.customers.
+name: customers
+description: Clean customer master data from the CRM export.
+mode: etl
+
+source:
+  type: json
+  path: ../data/samples/customers.jsonl
+
+steps:
+  - op: strip_whitespace            # all text columns; blank strings become null
+  - op: normalize_case
+    columns: [email]
+    case: lower
+  - op: normalize_case
+    columns: [country]
+    case: upper
+  - op: replace_values              # full country names → ISO 3166 codes
+    column: country
+    mapping:
+      SPAIN: ES
+      MEXICO: MX
+      COLOMBIA: CO
+      ARGENTINA: AR
+      CHILE: CL
+      PERU: PE
+      UNITED STATES: US
+  - op: cast
+    columns:
+      signup_date: date
+      is_active: bool
+  - op: drop_duplicates             # the export contains corrected re-deliveries
+    columns: [customer_id]
+    keep: last
+
+quality:
+  - type: schema
+    columns: [customer_id, name, email, country, signup_date, is_active]
+    exact: true
+  - type: not_null
+    column: customer_id
+  - type: unique
+    columns: [customer_id]
+  - type: regex
+    column: email
+    pattern: '[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}'
+    quarantine: true
+  - type: allowed_values
+    column: country
+    values: [ES, MX, CO, AR, CL, PE, US]
+  - type: not_null
+    column: signup_date
+    severity: warn
+  - type: row_count
+    min: 100
+
+sink:
+  type: postgres
+  table: customers
+  mode: replace

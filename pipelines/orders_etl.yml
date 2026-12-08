@@ -1,0 +1,67 @@
+# ETL: clean the daily orders CSV and upsert it into warehouse.orders (idempotent re-runs).
+name: orders
+description: Clean and validate e-commerce orders, then upsert them by order id.
+mode: etl
+
+source:
+  type: csv
+  path: ../data/samples/orders.csv
+
+steps:
+  - op: strip_whitespace
+  - op: normalize_case
+    columns: [status]
+    case: lower
+  - op: cast                        # unparseable values become null and are counted
+    columns:
+      order_date: date
+      quantity: int
+      unit_price: float
+      discount: float
+  - op: fill_null
+    values:
+      discount: 0
+  - op: drop_duplicates             # retried exports re-deliver identical rows
+    columns: [order_id]
+  - op: derive
+    columns:
+      total: round(quantity * unit_price * (1 - discount), 2)
+
+quality:
+  # Row-level problems: quarantine the bad rows, load the rest.
+  - type: not_null
+    column: order_date
+    quarantine: true
+  - type: not_null
+    column: quantity
+    quarantine: true
+  - type: range
+    column: quantity
+    min: 1
+    quarantine: true
+  - type: allowed_values
+    column: status
+    values: [completed, cancelled, refunded, pending]
+    quarantine: true
+  # Dataset-level guarantees: fail the run (nothing is loaded) if violated.
+  - type: unique
+    columns: [order_id]
+  - type: range
+    column: unit_price
+    min: 0.01
+  - type: range
+    column: discount
+    min: 0
+    max: 0.5
+  - type: schema
+    columns: [order_id, customer_id, sku, order_date, quantity, unit_price, discount, status, total]
+    exact: true
+  - type: row_count
+    min: 1000
+    severity: warn
+
+sink:
+  type: postgres
+  table: orders
+  mode: upsert
+  key: [order_id]

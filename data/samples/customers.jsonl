@@ -1,0 +1,310 @@
+{"customer_id": "C0001", "name": "Jorge García", "email": "jorge.garcia1@example.com", "country": " pe ", "signup_date": "2025-03-26", "is_active": "no"}
+{"customer_id": "C0002", "name": "Jorge Rojas", "email": "jorge.rojas2@example.com", "country": "PE", "signup_date": "2024-06-22", "is_active": "false"}
+{"customer_id": "C0003", "name": "Luis García", "email": "luis.garcia3@example.com", "country": "ES", "signup_date": "2025-05-23", "is_active": "no"}
+{"customer_id": "C0004", "name": "Ana Ramírez", "email": "ana.ramirez4@example.com", "country": " mx ", "signup_date": "2023-12-30", "is_active": "1"}
+{"customer_id": "C0005", "name": "Elena Ortiz", "email": "elena.ortiz5@example.com", "country": "US", "signup_date": "2025-12-26", "is_active": "yes"}
+{"customer_id": "C0006", "name": "Valentina Pérez", "email": "VALENTINA.PEREZ6@EXAMPLE.COM", "country": "MX", "signup_date": "2025-05-26", "is_active": "N"}
+{"customer_id": "C0007", "name": "Camila Martínez", "email": "camila.martinez7@example.com", "country": "CO", "signup_date": "2023-08-18", "is_active": "N"}
+{"customer_id": "C0008", "name": "Luis Castro", "email": "luis.castro8@example.com", "country": "AR", "signup_date": "2024-07-01", "is_active": "false"}
+{"customer_id": "C0009", "name": "Camila Martínez", "email": "camila.martinez9@example.com", "country": "CL", "signup_date": "2025-03-07", "is_active": "N"}
+{"customer_id": "C0010", "name": "Marta García", "email": "marta.garcia10@example.com", "country": "PE", "signup_date": "2025-05-13", "is_active": "Y"}
+{"customer_id": "C0011", "name": "Diego Silva", "email": "diego.silva11@example.com", "country": "ES", "signup_date": "2024-12-08", "is_active": "Y"}
+{"customer_id": "C0012", "name": "Mateo López", "email": "mateo.lopez12@example.com", "country": "CO", "signup_date": "2025-01-03", "is_active": "no"}
+{"customer_id": "C0013", "name": "Marta Flores", "email": "marta.flores13 at example.com", "country": "PE", "signup_date": "2025-07-10", "is_active": "no"}
+{"customer_id": "C0014", "name": "Camila Pérez", "email": "camila.perez14@example.com", "country": "PE", "signup_date": "2024-01-28", "is_active": "no"}
+{"customer_id": "C0015", "name": "Luis Sánchez", "email": "luis.sanchez15@example.com", "country": "US", "signup_date": "2025-11-30", "is_active": "N"}
+{"customer_id": "C0016", "name": "Marta Sánchez", "email": "marta.sanchez16@example.com", "country": "chile", "signup_date": "2023-07-19", "is_active": "N"}
+{"customer_id": "C0017", "name": "Camila Rojas", "email": "CAMILA.ROJAS17@EXAMPLE.COM", "country": "AR", "signup_date": "2025-08-08", "is_active": "Y"}
+{"customer_id": "C0018", "name": "Tomás Ramírez", "email": "tomas.ramirez18@example.com", "country": "CO", "signup_date": "2023-11-29", "is_active": "1"}
+{"customer_id": "C0019", "name": "Camila Gómez", "email": "CAMILA.GOMEZ19@EXAMPLE.COM", "country": "MX", "signup_date": "2025-08-13", "is_active": "0"}
+{"customer_id": "C0020", "name": "Luis Silva", "email": "luis.silva20@example.com", "country": "ES", "signup_date": "2025-07-29", "is_active": "yes"}
+{"customer_id": "C0021", "name": "Andrés Flores", "email": "andres.flores21@example.com", "country": "ES", "signup_date": "2024-12-03", "is_active": "1"}
+{"customer_id": "C0022", "name": "Paula Ramírez", "email": "paula.ramirez22@example.com", "country": "CO", "signup_date": "2024-06-14", "is_active": "true"}
+{"customer_id": "C0023", "name": "Jorge Rojas", "email": "jorge.rojas23@example.com", "country": "CL", "signup_date": "2023-11-25", "is_active": "Y"}
+{"customer_id": "C0024", "name": "Valentina Martínez", "email": "valentina.martinez24@example.com", "country": "CO", "signup_date": "2024-10-13", "is_active": "yes"}
+{"customer_id": "C0025", "name": "Elena Ramírez", "email": "elena.ramirez25@example.com", "country": "US", "signup_date": "2025-07-03", "is_active": "false"}
+{"customer_id": "C0026", "name": "Pablo Silva", "email": "pablo.silva26 at example.com", "country": "PE", "signup_date": "2024-07-31", "is_active": "no"}
+{"customer_id": "C0027", "name": "Carlos Ramírez", "email": "carlos.ramirez27@example.com", "country": "US", "signup_date": "2024-07-07", "is_active": "true"}
+{"customer_id": "C0028", "name": "Javier García", "email": "javier.garcia28@example.com", "country": "Spain", "signup_date": "2024-12-26", "is_active": "Y"}
+{"customer_id": "C0029", "name": "Marta Martínez", "email": "marta.martinez29@example.com", "country": "PE", "signup_date": "2024-08-22", "is_active": "false"}
+{"customer_id": "C0030", "name": "Tomás Ortiz", "email": "tomas.ortiz30@example.com", "country": "MX", "signup_date": "2025-08-23", "is_active": "0"}
+{"customer_id": "C0031", "name": "Carlos Pérez", "email": "carlos.perez31@example.com", "country": "CL", "signup_date": "2023-07-23", "is_active": "1"}
+{"customer_id": "C0032", "name": "Tomás Ortiz", "email": "tomas.ortiz32@example.com", "country": "PE", "signup_date": "2024-01-26", "is_active": "no"}
+{"customer_id": "C0033", "name": "Camila Rojas", "email": "camila.rojas33@example.com", "country": "PE", "signup_date": "2024-12-15", "is_active": "0"}
+{"customer_id": "C0034", "name": "Paula Martínez", "email": "paula.martinez34@example.com", "country": "MX", "signup_date": "2025-05-16", "is_active": "false"}
+{"customer_id": "C0035", "name": "  Tomás Sánchez  ", "email": "tomas.sanchez35@example.com", "country": "CL", "signup_date": "2025-05-21", "is_active": "true"}
+{"customer_id": "C0036", "name": "  Luis Sánchez  ", "email": "luis.sanchez36@example.com", "country": "ES", "signup_date": "2025-11-30", "is_active": "N"}
+{"customer_id": "C0037", "name": "Diego Pérez", "email": "diego.perez37@example.com", "country": "PE", "signup_date": "2024-08-22", "is_active": "no"}
+{"customer_id": "C0038", "name": "Javier Sánchez", "email": "javier.sanchez38@example.com", "country": "United States", "signup_date": "2024-09-04", "is_active": "1"}
+{"customer_id": "C0039", "name": "Andrés Gómez", "email": "andres.gomez39@example.com", "country": "AR", "signup_date": "2024-11-07", "is_active": "0"}
+{"customer_id": "C0040", "name": "  Luis Rojas  ", "email": "luis.rojas40@example.com", "country": "PE", "signup_date": "2024-03-11", "is_active": "false"}
+{"customer_id": "C0041", "name": "Valentina Ortiz", "email": "valentina.ortiz41@example.com", "country": " us ", "signup_date": "2025-09-12", "is_active": "no"}
+{"customer_id": "C0042", "name": "Paula López", "email": "paula.lopez42@example.com", "country": "AR", "signup_date": "2025-06-28", "is_active": "Y"}
+{"customer_id": "C0043", "name": "  Marta Torres  ", "email": "marta.torres43@example.com", "country": "US", "signup_date": "2023-08-03", "is_active": "false"}
+{"customer_id": "C0044", "name": "Tomás Silva", "email": "tomas.silva44 at example.com", "country": "ES", "signup_date": "2025-09-28", "is_active": "no"}
+{"customer_id": "C0045", "name": "Javier Torres", "email": "javier.torres45@example.com", "country": "MX", "signup_date": "2023-07-31", "is_active": "1"}
+{"customer_id": "C0046", "name": "Carlos Díaz", "email": "carlos.diaz46@example.com", "country": "ES", "signup_date": "2024-11-28", "is_active": "Y"}
+{"customer_id": "C0047", "name": "Paula Pérez", "email": "paula.perez47 at example.com", "country": "AR", "signup_date": "2024-01-19", "is_active": "0"}
+{"customer_id": "C0048", "name": "Pablo Sánchez", "email": "pablo.sanchez48@example.com", "country": "ES", "signup_date": "2024-05-18", "is_active": "true"}
+{"customer_id": "C0049", "name": "  Luis García  ", "email": "luis.garcia49@example.com", "country": "CL", "signup_date": "2024-08-31", "is_active": "yes"}
+{"customer_id": "C0050", "name": "Daniela Martínez", "email": "daniela.martinez50@example.com", "country": "US", "signup_date": "2025-06-25", "is_active": "false"}
+{"customer_id": "C0051", "name": "Diego Díaz", "email": "diego.diaz51@example.com", "country": "ES", "signup_date": "2024-05-28", "is_active": "no"}
+{"customer_id": "C0052", "name": "Luis Flores", "email": "luis.flores52@example.com", "country": "ES", "signup_date": "2024-10-29", "is_active": "N"}
+{"customer_id": "C0053", "name": "Sofía Rojas", "email": "sofia.rojas53@example.com", "country": "PE", "signup_date": "not available", "is_active": "no"}
+{"customer_id": "C0054", "name": "  Pablo Torres  ", "email": "pablo.torres54@example.com", "country": "CO", "signup_date": "2023-11-24", "is_active": "false"}
+{"customer_id": "C0055", "name": "Jorge Martínez", "email": "JORGE.MARTINEZ55@EXAMPLE.COM", "country": "CL", "signup_date": "2025-05-28", "is_active": "Y"}
+{"customer_id": "C0056", "name": "Mateo Martínez", "email": "mateo.martinez56 at example.com", "country": "MX", "signup_date": "2024-12-19", "is_active": "Y"}
+{"customer_id": "C0057", "name": "Tomás Castro", "email": "tomas.castro57@example.com", "country": "CO", "signup_date": "2024-04-15", "is_active": "true"}
+{"customer_id": "C0058", "name": "Tomás Pérez", "email": "tomas.perez58@example.com", "country": "PE", "signup_date": "not available", "is_active": "yes"}
+{"customer_id": "C0059", "name": "Tomás López", "email": "tomas.lopez59@example.com", "country": "CO", "signup_date": "2025-03-19", "is_active": "no"}
+{"customer_id": "C0060", "name": "Sofía Rojas", "email": "sofia.rojas60@example.com", "country": "PE", "signup_date": "2023-08-12", "is_active": "Y"}
+{"customer_id": "C0061", "name": "Elena Silva", "email": "elena.silva61@example.com", "country": "ES", "signup_date": "2025-09-29", "is_active": "1"}
+{"customer_id": "C0062", "name": "Luis García", "email": "luis.garcia62@example.com", "country": "CO", "signup_date": "2023-11-04", "is_active": "yes"}
+{"customer_id": "C0063", "name": "Elena López", "email": "elena.lopez63@example.com", "country": "PE", "signup_date": "2024-10-06", "is_active": "1"}
+{"customer_id": "C0064", "name": "Jorge Martínez", "email": "jorge.martinez64@example.com", "country": "PE", "signup_date": "2025-08-02", "is_active": "true"}
+{"customer_id": "C0065", "name": "Tomás López", "email": "tomas.lopez65@example.com", "country": "AR", "signup_date": "2025-08-24", "is_active": "true"}
+{"customer_id": "C0066", "name": "Luis Gómez", "email": "luis.gomez66@example.com", "country": "MX", "signup_date": "2024-02-03", "is_active": "no"}
+{"customer_id": "C0067", "name": "Mateo Ortiz", "email": "mateo.ortiz67@example.com", "country": "CL", "signup_date": "2023-07-21", "is_active": "1"}
+{"customer_id": "C0068", "name": "Lucía Sánchez", "email": "lucia.sanchez68@example.com", "country": "US", "signup_date": "2025-07-19", "is_active": "yes"}
+{"customer_id": "C0069", "name": "Ana López", "email": "ana.lopez69@example.com", "country": "PE", "signup_date": "2025-01-26", "is_active": "1"}
+{"customer_id": "C0070", "name": "Diego Pérez", "email": "diego.perez70@example.com", "country": "MX", "signup_date": "2023-10-18", "is_active": "false"}
+{"customer_id": "C0071", "name": "Luis Silva", "email": "luis.silva71@example.com", "country": "AR", "signup_date": "2025-05-19", "is_active": "no"}
+{"customer_id": "C0072", "name": "Paula Gómez", "email": "paula.gomez72@example.com", "country": " co ", "signup_date": "2023-09-14", "is_active": "no"}
+{"customer_id": "C0073", "name": "Sofía Díaz", "email": "sofia.diaz73@example.com", "country": "CO", "signup_date": "2025-03-22", "is_active": "false"}
+{"customer_id": "C0074", "name": "Elena Gómez", "email": "elena.gomez74@example.com", "country": "PE", "signup_date": "2024-07-29", "is_active": "1"}
+{"customer_id": "C0075", "name": "Tomás Gómez", "email": "tomas.gomez75 at example.com", "country": "ES", "signup_date": "2025-09-05", "is_active": "Y"}
+{"customer_id": "C0076", "name": "Elena García", "email": "elena.garcia76@example.com", "country": "ES", "signup_date": "2024-05-01", "is_active": "1"}
+{"customer_id": "C0077", "name": "Valentina Díaz", "email": "valentina.diaz77@example.com", "country": "CL", "signup_date": "2024-07-27", "is_active": "false"}
+{"customer_id": "C0078", "name": "  Sofía Pérez  ", "email": "sofia.perez78@example.com", "country": "ES", "signup_date": "2024-01-07", "is_active": "1"}
+{"customer_id": "C0079", "name": "Tomás Rojas", "email": "tomas.rojas79@example.com", "country": "PE", "signup_date": "2023-12-04", "is_active": "no"}
+{"customer_id": "C0080", "name": "Marta Rojas", "email": "marta.rojas80@example.com", "country": "CO", "signup_date": "2024-04-03", "is_active": "N"}
+{"customer_id": "C0081", "name": "Jorge Castro", "email": "jorge.castro81@example.com", "country": "CO", "signup_date": "2024-07-31", "is_active": "Y"}
+{"customer_id": "C0082", "name": "Valentina Díaz", "email": "valentina.diaz82@example.com", "country": " pe ", "signup_date": "2025-03-05", "is_active": "yes"}
+{"customer_id": "C0083", "name": "Camila Rojas", "email": "camila.rojas83@example.com", "country": "PE", "signup_date": "2025-07-07", "is_active": "Y"}
+{"customer_id": "C0084", "name": "Ana Pérez", "email": "ana.perez84@example.com", "country": "CO", "signup_date": "2025-05-31", "is_active": "1"}
+{"customer_id": "C0085", "name": "Valentina Torres", "email": "valentina.torres85@example.com", "country": "AR", "signup_date": "2024-10-06", "is_active": "no"}
+{"customer_id": "C0086", "name": "Carlos Rojas", "email": "CARLOS.ROJAS86@EXAMPLE.COM", "country": "ES", "signup_date": "2025-03-17", "is_active": "N"}
+{"customer_id": "C0087", "name": "Diego Rojas", "email": "diego.rojas87 at example.com", "country": "CO", "signup_date": "2025-05-16", "is_active": "no"}
+{"customer_id": "C0088", "name": "Luis Sánchez", "email": "luis.sanchez88@example.com", "country": "AR", "signup_date": "2024-04-16", "is_active": "false"}
+{"customer_id": "C0089", "name": "Sofía Castro", "email": "sofia.castro89@example.com", "country": "PE", "signup_date": "2024-12-04", "is_active": "0"}
+{"customer_id": "C0090", "name": "Lucía Rojas", "email": "lucia.rojas90@example.com", "country": "PE", "signup_date": "2025-12-27", "is_active": "false"}
+{"customer_id": "C0091", "name": "  Diego López  ", "email": "diego.lopez91@example.com", "country": "US", "signup_date": "2024-01-20", "is_active": "0"}
+{"customer_id": "C0092", "name": "Diego Silva", "email": "diego.silva92@example.com", "country": "ES", "signup_date": "2024-09-21", "is_active": "yes"}
+{"customer_id": "C0093", "name": "Daniela Ramírez", "email": "daniela.ramirez93@example.com", "country": "CL", "signup_date": "2025-02-11", "is_active": "0"}
+{"customer_id": "C0094", "name": "Daniela Díaz", "email": "daniela.diaz94@example.com", "country": "US", "signup_date": "2024-06-19", "is_active": "0"}
+{"customer_id": "C0095", "name": "Javier Torres", "email": "javier.torres95@example.com", "country": "CO", "signup_date": "2023-11-24", "is_active": "no"}
+{"customer_id": "C0096", "name": "Elena Ortiz", "email": "elena.ortiz96@example.com", "country": "US", "signup_date": "2024-07-17", "is_active": "0"}
+{"customer_id": "C0097", "name": "Elena Torres", "email": "elena.torres97@example.com", "country": "spain", "signup_date": "2024-01-02", "is_active": "Y"}
+{"customer_id": "C0098", "name": "Valentina Ramírez", "email": "valentina.ramirez98@example.com", "country": " es ", "signup_date": "2025-08-13", "is_active": "yes"}
+{"customer_id": "C0099", "name": "Lucía Castro", "email": "lucia.castro99@example.com", "country": "MX", "signup_date": "2025-10-28", "is_active": "1"}
+{"customer_id": "C0100", "name": "Tomás Torres", "email": "tomas.torres100@example.com", "country": "AR", "signup_date": "2025-10-30", "is_active": "no"}
+{"customer_id": "C0101", "name": "Camila Ortiz", "email": "camila.ortiz101@example.com", "country": "CL", "signup_date": "2024-01-20", "is_active": "true"}
+{"customer_id": "C0102", "name": "Camila Torres", "email": "camila.torres102@example.com", "country": "ES", "signup_date": "2025-01-06", "is_active": "Y"}
+{"customer_id": "C0103", "name": "Andrés Ramírez", "email": "andres.ramirez103@example.com", "country": "PE", "signup_date": "2023-12-11", "is_active": "no"}
+{"customer_id": "C0104", "name": "Elena Díaz", "email": "elena.diaz104@example.com", "country": "AR", "signup_date": "2025-12-03", "is_active": "1"}
+{"customer_id": "C0105", "name": "Camila Castro", "email": "camila.castro105@example.com", "country": "MX", "signup_date": "2023-08-25", "is_active": "0"}
+{"customer_id": "C0106", "name": "Tomás García", "email": "TOMAS.GARCIA106@EXAMPLE.COM", "country": "AR", "signup_date": "2024-05-05", "is_active": "true"}
+{"customer_id": "C0107", "name": "  Andrés López  ", "email": "andres.lopez107@example.com", "country": "US", "signup_date": "2024-09-16", "is_active": "yes"}
+{"customer_id": "C0108", "name": "Camila Gómez", "email": "camila.gomez108@example.com", "country": "MX", "signup_date": "2024-09-23", "is_active": "N"}
+{"customer_id": "C0109", "name": "Camila Pérez", "email": "camila.perez109@example.com", "country": "United States", "signup_date": "2023-09-03", "is_active": "1"}
+{"customer_id": "C0110", "name": "Javier García", "email": "javier.garcia110@example.com", "country": "PE", "signup_date": "2024-06-28", "is_active": "true"}
+{"customer_id": "C0111", "name": "Mateo Sánchez", "email": "mateo.sanchez111@example.com", "country": "PE", "signup_date": "2025-10-23", "is_active": "true"}
+{"customer_id": "C0112", "name": "Diego Sánchez", "email": "diego.sanchez112@example.com", "country": "united states", "signup_date": "2025-12-12", "is_active": "yes"}
+{"customer_id": "C0113", "name": "Jorge Flores", "email": "jorge.flores113@example.com", "country": "MX", "signup_date": "2024-09-12", "is_active": "Y"}
+{"customer_id": "C0114", "name": "Carlos Flores", "email": "carlos.flores114@example.com", "country": "CL", "signup_date": "2023-11-28", "is_active": "false"}
+{"customer_id": "C0115", "name": "Carlos Pérez", "email": "carlos.perez115@example.com", "country": "ES", "signup_date": "2024-05-19", "is_active": "true"}
+{"customer_id": "C0116", "name": "Camila Díaz", "email": "camila.diaz116@example.com", "country": "PE", "signup_date": "2025-06-12", "is_active": "false"}
+{"customer_id": "C0117", "name": "Diego Martínez", "email": "diego.martinez117@example.com", "country": "PE", "signup_date": "2023-11-02", "is_active": "Y"}
+{"customer_id": "C0118", "name": "Jorge Ortiz", "email": "jorge.ortiz118@example.com", "country": "CL", "signup_date": "2023-10-23", "is_active": "true"}
+{"customer_id": "C0119", "name": "  Andrés Rojas  ", "email": "andres.rojas119@example.com", "country": "CO", "signup_date": "2025-10-23", "is_active": "N"}
+{"customer_id": "C0120", "name": "Andrés Silva", "email": "andres.silva120@example.com", "country": "AR", "signup_date": "2025-09-15", "is_active": "1"}
+{"customer_id": "C0121", "name": "Paula Castro", "email": "paula.castro121@example.com", "country": "MX", "signup_date": "2024-10-13", "is_active": "yes"}
+{"customer_id": "C0122", "name": "Elena Flores", "email": "elena.flores122@example.com", "country": "US", "signup_date": "2024-06-29", "is_active": "0"}
+{"customer_id": "C0123", "name": "Elena Gómez", "email": "elena.gomez123@example.com", "country": "US", "signup_date": "2025-02-30", "is_active": "false"}
+{"customer_id": "C0124", "name": "Diego Ortiz", "email": "diego.ortiz124@example.com", "country": "AR", "signup_date": "2024-05-28", "is_active": "1"}
+{"customer_id": "C0125", "name": "Javier Silva", "email": "javier.silva125@example.com", "country": "colombia", "signup_date": "2025-06-29", "is_active": "0"}
+{"customer_id": "C0126", "name": "Valentina Pérez", "email": "valentina.perez126@example.com", "country": "CL", "signup_date": "2024-01-14", "is_active": "Y"}
+{"customer_id": "C0127", "name": "Daniela Sánchez", "email": "daniela.sanchez127@example.com", "country": "ES", "signup_date": "2025-04-29", "is_active": "1"}
+{"customer_id": "C0128", "name": "Diego Castro", "email": "diego.castro128@example.com", "country": "AR", "signup_date": "2024-03-11", "is_active": "0"}
+{"customer_id": "C0129", "name": "Ana Martínez", "email": "ana.martinez129@example.com", "country": "CO", "signup_date": "2025-05-20", "is_active": "1"}
+{"customer_id": "C0130", "name": "Pablo Rojas", "email": "pablo.rojas130@example.com", "country": "CL", "signup_date": "2024-12-20", "is_active": "0"}
+{"customer_id": "C0131", "name": "Mateo Díaz", "email": "mateo.diaz131@example.com", "country": "PE", "signup_date": "2024-06-17", "is_active": "N"}
+{"customer_id": "C0132", "name": "Paula Pérez", "email": "PAULA.PEREZ132@EXAMPLE.COM", "country": "CO", "signup_date": "2025-04-19", "is_active": "no"}
+{"customer_id": "C0133", "name": "Sofía Gómez", "email": "sofia.gomez133@example.com", "country": " es ", "signup_date": "2023-12-03", "is_active": "yes"}
+{"customer_id": "C0134", "name": "Javier Pérez", "email": "javier.perez134@example.com", "country": "PE", "signup_date": "2024-05-08", "is_active": "Y"}
+{"customer_id": "C0135", "name": "Sofía Pérez", "email": "sofia.perez135@example.com", "country": "MX", "signup_date": "2024-12-28", "is_active": "yes"}
+{"customer_id": "C0136", "name": "Tomás López", "email": "tomas.lopez136@example.com", "country": "CO", "signup_date": "2025-11-16", "is_active": "true"}
+{"customer_id": "C0137", "name": "Lucía Rojas", "email": "LUCIA.ROJAS137@EXAMPLE.COM", "country": "US", "signup_date": "2023-11-23", "is_active": "0"}
+{"customer_id": "C0138", "name": "Ana Flores", "email": "ana.flores138@example.com", "country": "CO", "signup_date": "2024-09-08", "is_active": "0"}
+{"customer_id": "C0139", "name": "Carlos García", "email": "CARLOS.GARCIA139@EXAMPLE.COM", "country": "CO", "signup_date": "2023-08-03", "is_active": "0"}
+{"customer_id": "C0140", "name": "Marta Díaz", "email": "marta.diaz140 at example.com", "country": "AR", "signup_date": "2025-10-18", "is_active": "true"}
+{"customer_id": "C0141", "name": "Pablo Martínez", "email": "pablo.martinez141@example.com", "country": "MX", "signup_date": "2025-09-02", "is_active": "1"}
+{"customer_id": "C0142", "name": "Diego Ortiz", "email": "diego.ortiz142@example.com", "country": "CL", "signup_date": "2024-12-08", "is_active": "0"}
+{"customer_id": "C0143", "name": "Pablo Silva", "email": "pablo.silva143@example.com", "country": "CL", "signup_date": "2024-10-19", "is_active": "Y"}
+{"customer_id": "C0144", "name": "Luis Flores", "email": "luis.flores144@example.com", "country": "PE", "signup_date": "2025-09-22", "is_active": "no"}
+{"customer_id": "C0145", "name": "Elena Rojas", "email": "elena.rojas145 at example.com", "country": "ES", "signup_date": "2025-07-25", "is_active": "no"}
+{"customer_id": "C0146", "name": "Marta López", "email": "marta.lopez146@example.com", "country": "ES", "signup_date": "2024-11-09", "is_active": "0"}
+{"customer_id": "C0147", "name": "Javier Pérez", "email": "javier.perez147@example.com", "country": "ES", "signup_date": "2025-05-09", "is_active": "Y"}
+{"customer_id": "C0148", "name": "Paula Martínez", "email": "paula.martinez148@example.com", "country": "PE", "signup_date": "2025-05-07", "is_active": "Y"}
+{"customer_id": "C0149", "name": "Sofía Díaz", "email": "sofia.diaz149@example.com", "country": "ES", "signup_date": "2024-06-23", "is_active": "no"}
+{"customer_id": "C0150", "name": "Elena Silva", "email": "elena.silva150 at example.com", "country": "MX", "signup_date": "2025-10-20", "is_active": "true"}
+{"customer_id": "C0151", "name": "Pablo Flores", "email": "pablo.flores151@example.com", "country": "PE", "signup_date": "2023-09-10", "is_active": "Y"}
+{"customer_id": "C0152", "name": "Paula Castro", "email": "paula.castro152@example.com", "country": "CO", "signup_date": "2024-01-16", "is_active": "1"}
+{"customer_id": "C0153", "name": "Daniela Ramírez", "email": "daniela.ramirez153@example.com", "country": "AR", "signup_date": "2024-10-10", "is_active": "false"}
+{"customer_id": "C0154", "name": "  Andrés Castro  ", "email": "andres.castro154@example.com", "country": "CO", "signup_date": "2024-04-23", "is_active": "Y"}
+{"customer_id": "C0155", "name": "Diego Rojas", "email": "diego.rojas155@example.com", "country": "US", "signup_date": "2023-08-04", "is_active": "true"}
+{"customer_id": "C0156", "name": "Elena Flores", "email": "elena.flores156@example.com", "country": "ES", "signup_date": "2023-11-12", "is_active": "yes"}
+{"customer_id": "C0157", "name": "Paula Pérez", "email": "paula.perez157@example.com", "country": "MX", "signup_date": "2024-05-12", "is_active": "1"}
+{"customer_id": "C0158", "name": "Javier Martínez", "email": "javier.martinez158@example.com", "country": "AR", "signup_date": "2025-01-10", "is_active": "1"}
+{"customer_id": "C0159", "name": "Jorge Silva", "email": "jorge.silva159@example.com", "country": "MX", "signup_date": "2025-01-29", "is_active": "1"}
+{"customer_id": "C0160", "name": "Pablo Rojas", "email": "pablo.rojas160@example.com", "country": "AR", "signup_date": "2023-09-21", "is_active": "true"}
+{"customer_id": "C0161", "name": "Valentina Pérez", "email": "valentina.perez161@example.com", "country": "CO", "signup_date": "2025-09-05", "is_active": "1"}
+{"customer_id": "C0162", "name": "Ana Rojas", "email": "ana.rojas162@example.com", "country": "US", "signup_date": "2024-06-25", "is_active": "0"}
+{"customer_id": "C0163", "name": "Sofía Ramírez", "email": "sofia.ramirez163@example.com", "country": "CO", "signup_date": "2024-04-04", "is_active": "0"}
+{"customer_id": "C0164", "name": "Luis Sánchez", "email": "luis.sanchez164@example.com", "country": "CO", "signup_date": "2024-06-18", "is_active": "yes"}
+{"customer_id": "C0165", "name": "Paula Castro", "email": "paula.castro165@example.com", "country": "AR", "signup_date": "2025-08-30", "is_active": "true"}
+{"customer_id": "C0166", "name": "Diego Castro", "email": "diego.castro166@example.com", "country": "MX", "signup_date": "2025-02-17", "is_active": "true"}
+{"customer_id": "C0167", "name": "Marta Sánchez", "email": "marta.sanchez167@example.com", "country": "US", "signup_date": "2025-09-07", "is_active": "0"}
+{"customer_id": "C0168", "name": "Lucía Torres", "email": "lucia.torres168@example.com", "country": "PE", "signup_date": "2025-03-09", "is_active": "Y"}
+{"customer_id": "C0169", "name": "Javier Torres", "email": "javier.torres169@example.com", "country": "MX", "signup_date": "2024-09-21", "is_active": "yes"}
+{"customer_id": "C0170", "name": "Daniela Castro", "email": "daniela.castro170@example.com", "country": "MX", "signup_date": "2025-02-30", "is_active": "false"}
+{"customer_id": "C0171", "name": "Valentina Ortiz", "email": "valentina.ortiz171@example.com", "country": "CL", "signup_date": "2025-02-30", "is_active": "true"}
+{"customer_id": "C0172", "name": "Javier Silva", "email": "javier.silva172@example.com", "country": "MX", "signup_date": "2024-10-01", "is_active": "0"}
+{"customer_id": "C0173", "name": "Tomás Ortiz", "email": "tomas.ortiz173@example.com", "country": "CL", "signup_date": "2024-12-11", "is_active": "0"}
+{"customer_id": "C0174", "name": "Sofía Castro", "email": "sofia.castro174@example.com", "country": "mexico", "signup_date": "2024-05-26", "is_active": "1"}
+{"customer_id": "C0175", "name": "Luis Gómez", "email": "luis.gomez175@example.com", "country": "PE", "signup_date": "2024-09-04", "is_active": "1"}
+{"customer_id": "C0176", "name": "Lucía Torres", "email": "lucia.torres176@example.com", "country": "ES", "signup_date": "2025-08-25", "is_active": "N"}
+{"customer_id": "C0177", "name": "Paula Martínez", "email": "paula.martinez177@example.com", "country": "CL", "signup_date": "2024-09-21", "is_active": "true"}
+{"customer_id": "C0178", "name": "Andrés Silva", "email": "andres.silva178@example.com", "country": "PE", "signup_date": "2025-07-27", "is_active": "false"}
+{"customer_id": "C0179", "name": "Elena Gómez", "email": "elena.gomez179@example.com", "country": "CL", "signup_date": "2024-01-23", "is_active": "1"}
+{"customer_id": "C0180", "name": "Valentina Silva", "email": "valentina.silva180@example.com", "country": "PE", "signup_date": "2023-08-06", "is_active": "1"}
+{"customer_id": "C0181", "name": "Javier Silva", "email": "javier.silva181@example.com", "country": " cl ", "signup_date": "2025-11-26", "is_active": "false"}
+{"customer_id": "C0182", "name": "Pablo Sánchez", "email": "pablo.sanchez182@example.com", "country": "PE", "signup_date": "2025-10-01", "is_active": "1"}
+{"customer_id": "C0183", "name": "Jorge Torres", "email": "jorge.torres183@example.com", "country": "MX", "signup_date": "2024-01-22", "is_active": "Y"}
+{"customer_id": "C0184", "name": "Luis Gómez", "email": "luis.gomez184@example.com", "country": "US", "signup_date": "2025-11-05", "is_active": "Y"}
+{"customer_id": "C0185", "name": "Andrés López", "email": "andres.lopez185@example.com", "country": "MX", "signup_date": "2024-07-07", "is_active": "1"}
+{"customer_id": "C0186", "name": "Carlos López", "email": "carlos.lopez186@example.com", "country": "MX", "signup_date": "2025-10-13", "is_active": "1"}
+{"customer_id": "C0187", "name": "Diego Torres", "email": "diego.torres187@example.com", "country": "CL", "signup_date": "2025-08-08", "is_active": "no"}
+{"customer_id": "C0188", "name": "Elena Torres", "email": "elena.torres188@example.com", "country": "CO", "signup_date": "2024-02-19", "is_active": "true"}
+{"customer_id": "C0189", "name": "  Paula Pérez  ", "email": "paula.perez189@example.com", "country": "PE", "signup_date": "2024-06-21", "is_active": "yes"}
+{"customer_id": "C0190", "name": "Mateo Flores", "email": "mateo.flores190@example.com", "country": "CO", "signup_date": "2024-03-18", "is_active": "1"}
+{"customer_id": "C0191", "name": "Paula Silva", "email": "paula.silva191@example.com", "country": "CO", "signup_date": "2025-06-12", "is_active": "1"}
+{"customer_id": "C0192", "name": "Jorge Sánchez", "email": "jorge.sanchez192@example.com", "country": "AR", "signup_date": "2024-05-26", "is_active": "N"}
+{"customer_id": "C0193", "name": "Pablo García", "email": "pablo.garcia193@example.com", "country": "US", "signup_date": "", "is_active": "1"}
+{"customer_id": "C0194", "name": "Luis Flores", "email": "luis.flores194@example.com", "country": "PE", "signup_date": "2024-08-11", "is_active": "Y"}
+{"customer_id": "C0195", "name": "Diego Flores", "email": "diego.flores195@example.com", "country": "US", "signup_date": "2025-01-06", "is_active": "no"}
+{"customer_id": "C0196", "name": "Elena Rojas", "email": "elena.rojas196@example.com", "country": "US", "signup_date": "2023-12-25", "is_active": "yes"}
+{"customer_id": "C0197", "name": "Luis Pérez", "email": "luis.perez197@example.com", "country": "US", "signup_date": "2024-10-07", "is_active": "true"}
+{"customer_id": "C0198", "name": "Lucía Martínez", "email": "lucia.martinez198 at example.com", "country": "CO", "signup_date": "2025-02-01", "is_active": "1"}
+{"customer_id": "C0199", "name": "Lucía Ortiz", "email": "lucia.ortiz199@example.com", "country": "CL", "signup_date": "2023-07-19", "is_active": "N"}
+{"customer_id": "C0200", "name": "Elena Silva", "email": "elena.silva200@example.com", "country": "MX", "signup_date": "2025-04-13", "is_active": "0"}
+{"customer_id": "C0201", "name": "Pablo Castro", "email": "pablo.castro201@example.com", "country": "US", "signup_date": "2025-01-20", "is_active": "false"}
+{"customer_id": "C0202", "name": "Marta López", "email": "marta.lopez202@example.com", "country": "US", "signup_date": "2025-05-15", "is_active": "1"}
+{"customer_id": "C0203", "name": "  Tomás Gómez  ", "email": "tomas.gomez203@example.com", "country": "ES", "signup_date": "2023-10-15", "is_active": "1"}
+{"customer_id": "C0204", "name": "Tomás Martínez", "email": "tomas.martinez204@example.com", "country": "AR", "signup_date": "2024-12-20", "is_active": "Y"}
+{"customer_id": "C0205", "name": "  Mateo Martínez  ", "email": "mateo.martinez205@example.com", "country": "PE", "signup_date": "2025-05-07", "is_active": "0"}
+{"customer_id": "C0206", "name": "Tomás Gómez", "email": "tomas.gomez206@example.com", "country": "CL", "signup_date": "2025-05-20", "is_active": "false"}
+{"customer_id": "C0207", "name": "Paula Castro", "email": "PAULA.CASTRO207@EXAMPLE.COM", "country": "CO", "signup_date": "2024-03-08", "is_active": "1"}
+{"customer_id": "C0208", "name": "Luis García", "email": "LUIS.GARCIA208@EXAMPLE.COM", "country": "CO", "signup_date": "2024-08-15", "is_active": "false"}
+{"customer_id": "C0209", "name": "Tomás López", "email": "tomas.lopez209@example.com", "country": "AR", "signup_date": "2024-09-24", "is_active": "N"}
+{"customer_id": "C0210", "name": "Tomás Díaz", "email": "tomas.diaz210@example.com", "country": "CL", "signup_date": "2023-12-03", "is_active": "yes"}
+{"customer_id": "C0211", "name": "Jorge Silva", "email": "jorge.silva211@example.com", "country": "AR", "signup_date": "2024-04-11", "is_active": "1"}
+{"customer_id": "C0212", "name": "Elena García", "email": "elena.garcia212@example.com", "country": "PE", "signup_date": "2024-12-18", "is_active": "no"}
+{"customer_id": "C0213", "name": "Diego Silva", "email": "diego.silva213@example.com", "country": "CO", "signup_date": "2025-09-22", "is_active": "N"}
+{"customer_id": "C0214", "name": "Mateo García", "email": "mateo.garcia214@example.com", "country": "AR", "signup_date": "2025-03-25", "is_active": "no"}
+{"customer_id": "C0215", "name": "  Paula Martínez  ", "email": "paula.martinez215@example.com", "country": "PE", "signup_date": "2025-05-29", "is_active": "true"}
+{"customer_id": "C0216", "name": "  Valentina Sánchez  ", "email": "valentina.sanchez216@example.com", "country": "MX", "signup_date": "2023-10-19", "is_active": "no"}
+{"customer_id": "C0217", "name": "Tomás Sánchez", "email": "tomas.sanchez217@example.com", "country": "CL", "signup_date": "2025-05-25", "is_active": "no"}
+{"customer_id": "C0218", "name": "Lucía Ortiz", "email": "lucia.ortiz218@example.com", "country": "CL", "signup_date": "2025-12-30", "is_active": "Y"}
+{"customer_id": "C0219", "name": "Lucía López", "email": "LUCIA.LOPEZ219@EXAMPLE.COM", "country": "CL", "signup_date": "2025-04-20", "is_active": "yes"}
+{"customer_id": "C0220", "name": "Ana López", "email": "ana.lopez220@example.com", "country": "ES", "signup_date": "2024-12-31", "is_active": "no"}
+{"customer_id": "C0221", "name": "Ana López", "email": "ana.lopez221@example.com", "country": "CO", "signup_date": "2025-11-09", "is_active": "yes"}
+{"customer_id": "C0222", "name": "Daniela Martínez", "email": "daniela.martinez222@example.com", "country": "PE", "signup_date": "2025-10-28", "is_active": "0"}
+{"customer_id": "C0223", "name": "Mateo Ramírez", "email": "mateo.ramirez223@example.com", "country": "CL", "signup_date": "2025-09-12", "is_active": "0"}
+{"customer_id": "C0224", "name": "Luis Castro", "email": "luis.castro224@example.com", "country": "US", "signup_date": "2023-07-29", "is_active": "Y"}
+{"customer_id": "C0225", "name": "Ana García", "email": "ana.garcia225@example.com", "country": "AR", "signup_date": "2023-08-18", "is_active": "1"}
+{"customer_id": "C0226", "name": "Jorge Torres", "email": "jorge.torres226@example.com", "country": "PE", "signup_date": "2024-10-04", "is_active": "false"}
+{"customer_id": "C0227", "name": "Valentina Flores", "email": "valentina.flores227@example.com", "country": "MX", "signup_date": "", "is_active": "yes"}
+{"customer_id": "C0228", "name": "Tomás Castro", "email": "tomas.castro228@example.com", "country": "CO", "signup_date": "2024-12-07", "is_active": "Y"}
+{"customer_id": "C0229", "name": "Andrés Martínez", "email": "andres.martinez229@example.com", "country": "US", "signup_date": "2024-01-14", "is_active": "false"}
+{"customer_id": "C0230", "name": "Tomás Castro", "email": "tomas.castro230@example.com", "country": "US", "signup_date": "2025-05-26", "is_active": "1"}
+{"customer_id": "C0231", "name": "Diego Díaz", "email": "diego.diaz231@example.com", "country": "CO", "signup_date": "2023-09-07", "is_active": "0"}
+{"customer_id": "C0232", "name": "Jorge Gómez", "email": "jorge.gomez232@example.com", "country": "AR", "signup_date": "2025-02-15", "is_active": "Y"}
+{"customer_id": "C0233", "name": "Lucía Rojas", "email": "lucia.rojas233@example.com", "country": "AR", "signup_date": "2025-10-25", "is_active": "false"}
+{"customer_id": "C0234", "name": "Marta Díaz", "email": "marta.diaz234@example.com", "country": "ES", "signup_date": "2023-12-01", "is_active": "N"}
+{"customer_id": "C0235", "name": "Tomás García", "email": "tomas.garcia235@example.com", "country": "CL", "signup_date": "2024-06-05", "is_active": "N"}
+{"customer_id": "C0236", "name": "Andrés Gómez", "email": "andres.gomez236@example.com", "country": "US", "signup_date": "2024-02-20", "is_active": "1"}
+{"customer_id": "C0237", "name": "Luis Pérez", "email": "LUIS.PEREZ237@EXAMPLE.COM", "country": "CL", "signup_date": "2025-02-16", "is_active": "N"}
+{"customer_id": "C0238", "name": "Daniela Sánchez", "email": "daniela.sanchez238@example.com", "country": "Mexico", "signup_date": "2024-02-29", "is_active": "0"}
+{"customer_id": "C0239", "name": "Mateo Silva", "email": "mateo.silva239@example.com", "country": "CL", "signup_date": "2024-12-21", "is_active": "false"}
+{"customer_id": "C0240", "name": "Diego Ortiz", "email": "diego.ortiz240@example.com", "country": "AR", "signup_date": "2023-08-20", "is_active": "true"}
+{"customer_id": "C0241", "name": "Elena García", "email": "elena.garcia241@example.com", "country": "MX", "signup_date": "2025-03-28", "is_active": "Y"}
+{"customer_id": "C0242", "name": "Mateo García", "email": "mateo.garcia242@example.com", "country": "MX", "signup_date": "2023-07-26", "is_active": "yes"}
+{"customer_id": "C0243", "name": "Camila Martínez", "email": "CAMILA.MARTINEZ243@EXAMPLE.COM", "country": "MX", "signup_date": "2023-12-05", "is_active": "true"}
+{"customer_id": "C0244", "name": "Daniela Sánchez", "email": "daniela.sanchez244@example.com", "country": "AR", "signup_date": "2024-10-29", "is_active": "0"}
+{"customer_id": "C0245", "name": "Mateo Pérez", "email": "mateo.perez245@example.com", "country": "PE", "signup_date": "2025-02-03", "is_active": "false"}
+{"customer_id": "C0246", "name": "Lucía López", "email": "lucia.lopez246@example.com", "country": "US", "signup_date": "2024-04-09", "is_active": "true"}
+{"customer_id": "C0247", "name": "Elena Torres", "email": "elena.torres247@example.com", "country": "PE", "signup_date": "2024-10-24", "is_active": "0"}
+{"customer_id": "C0248", "name": "Andrés Pérez", "email": "andres.perez248@example.com", "country": "MX", "signup_date": "2023-11-20", "is_active": "false"}
+{"customer_id": "C0249", "name": "Jorge Pérez", "email": "jorge.perez249@example.com", "country": "PE", "signup_date": "2024-02-07", "is_active": "0"}
+{"customer_id": "C0250", "name": "  Pablo García  ", "email": "pablo.garcia250@example.com", "country": "MX", "signup_date": "2024-11-23", "is_active": "true"}
+{"customer_id": "C0251", "name": "Pablo Sánchez", "email": "pablo.sanchez251@example.com", "country": "US", "signup_date": "not available", "is_active": "Y"}
+{"customer_id": "C0252", "name": "Ana Torres", "email": "ANA.TORRES252@EXAMPLE.COM", "country": "PE", "signup_date": "2024-10-18", "is_active": "yes"}
+{"customer_id": "C0253", "name": "  Tomás Castro  ", "email": "tomas.castro253@example.com", "country": "MX", "signup_date": "2024-08-07", "is_active": "N"}
+{"customer_id": "C0254", "name": "Luis Díaz", "email": "luis.diaz254@example.com", "country": "ES", "signup_date": "2024-09-18", "is_active": "false"}
+{"customer_id": "C0255", "name": "Andrés Flores", "email": "andres.flores255@example.com", "country": "AR", "signup_date": "2025-02-30", "is_active": "1"}
+{"customer_id": "C0256", "name": "Ana Gómez", "email": "ana.gomez256@example.com", "country": "MX", "signup_date": "2023-10-04", "is_active": "0"}
+{"customer_id": "C0257", "name": "Mateo Martínez", "email": "mateo.martinez257@example.com", "country": " ar ", "signup_date": "2023-08-21", "is_active": "false"}
+{"customer_id": "C0258", "name": "Camila Ramírez", "email": "camila.ramirez258@example.com", "country": "ES", "signup_date": "2024-11-22", "is_active": "Y"}
+{"customer_id": "C0259", "name": "Diego Gómez", "email": "diego.gomez259@example.com", "country": "US", "signup_date": "2025-07-13", "is_active": "false"}
+{"customer_id": "C0260", "name": "Jorge Ramírez", "email": "jorge.ramirez260@example.com", "country": "CL", "signup_date": "2025-06-17", "is_active": "N"}
+{"customer_id": "C0261", "name": "Lucía Sánchez", "email": "lucia.sanchez261@example.com", "country": " es ", "signup_date": "2025-08-05", "is_active": "Y"}
+{"customer_id": "C0262", "name": "Lucía Ortiz", "email": "lucia.ortiz262 at example.com", "country": "US", "signup_date": "2024-03-01", "is_active": "false"}
+{"customer_id": "C0263", "name": "Javier Torres", "email": "javier.torres263@example.com", "country": "US", "signup_date": "2024-06-03", "is_active": "0"}
+{"customer_id": "C0264", "name": "Valentina Silva", "email": "valentina.silva264@example.com", "country": "PE", "signup_date": "2025-02-12", "is_active": "yes"}
+{"customer_id": "C0265", "name": "Javier Torres", "email": "javier.torres265@example.com", "country": "PE", "signup_date": "2025-02-25", "is_active": "Y"}
+{"customer_id": "C0266", "name": "Mateo Ramírez", "email": "mateo.ramirez266@example.com", "country": "ES", "signup_date": "2025-02-18", "is_active": "0"}
+{"customer_id": "C0267", "name": "Luis Gómez", "email": "luis.gomez267@example.com", "country": "US", "signup_date": "2025-03-14", "is_active": "false"}
+{"customer_id": "C0268", "name": "Marta Flores", "email": "marta.flores268@example.com", "country": "CL", "signup_date": "2024-07-31", "is_active": "1"}
+{"customer_id": "C0269", "name": "Tomás Ortiz", "email": "tomas.ortiz269@example.com", "country": "PE", "signup_date": "2025-11-20", "is_active": "0"}
+{"customer_id": "C0270", "name": "Sofía Gómez", "email": "sofia.gomez270@example.com", "country": "CL", "signup_date": "2024-09-01", "is_active": "yes"}
+{"customer_id": "C0271", "name": "Paula Martínez", "email": "paula.martinez271@example.com", "country": "US", "signup_date": "2023-08-28", "is_active": "N"}
+{"customer_id": "C0272", "name": "Marta Ramírez", "email": "marta.ramirez272@example.com", "country": "peru", "signup_date": "2025-07-09", "is_active": "true"}
+{"customer_id": "C0273", "name": "Paula Ramírez", "email": "paula.ramirez273@example.com", "country": "CL", "signup_date": "2024-04-17", "is_active": "yes"}
+{"customer_id": "C0274", "name": "Pablo Díaz", "email": "pablo.diaz274@example.com", "country": "AR", "signup_date": "2023-10-31", "is_active": "N"}
+{"customer_id": "C0275", "name": "  Luis Ortiz  ", "email": "luis.ortiz275@example.com", "country": "PE", "signup_date": "2024-03-10", "is_active": "N"}
+{"customer_id": "C0276", "name": "Jorge Ramírez", "email": "jorge.ramirez276@example.com", "country": " pe ", "signup_date": "2024-12-02", "is_active": "Y"}
+{"customer_id": "C0277", "name": "Lucía Gómez", "email": "lucia.gomez277@example.com", "country": "ES", "signup_date": "2024-05-15", "is_active": "yes"}
+{"customer_id": "C0278", "name": "Pablo Rojas", "email": "PABLO.ROJAS278@EXAMPLE.COM", "country": "PE", "signup_date": "2024-02-23", "is_active": "1"}
+{"customer_id": "C0279", "name": "Marta Pérez", "email": "marta.perez279@example.com", "country": "CL", "signup_date": "2024-12-12", "is_active": "N"}
+{"customer_id": "C0280", "name": "Daniela Martínez", "email": "daniela.martinez280@example.com", "country": "PE", "signup_date": "2024-02-15", "is_active": "1"}
+{"customer_id": "C0281", "name": "Ana Gómez", "email": "ana.gomez281@example.com", "country": "CO", "signup_date": "2025-07-01", "is_active": "no"}
+{"customer_id": "C0282", "name": "  Javier Sánchez  ", "email": "javier.sanchez282@example.com", "country": "MX", "signup_date": "2025-08-14", "is_active": "yes"}
+{"customer_id": "C0283", "name": "Jorge Ramírez", "email": "jorge.ramirez283@example.com", "country": "US", "signup_date": "2024-06-28", "is_active": "true"}
+{"customer_id": "C0284", "name": "Lucía Flores", "email": "lucia.flores284@example.com", "country": " ar ", "signup_date": "2025-07-28", "is_active": "yes"}
+{"customer_id": "C0285", "name": "Carlos Castro", "email": "carlos.castro285@example.com", "country": "AR", "signup_date": "2025-11-18", "is_active": "1"}
+{"customer_id": "C0286", "name": "Diego Torres", "email": "diego.torres286@example.com", "country": "Chile", "signup_date": "2025-03-16", "is_active": "0"}
+{"customer_id": "C0287", "name": "Pablo Ortiz", "email": "pablo.ortiz287@example.com", "country": "US", "signup_date": "2024-09-08", "is_active": "no"}
+{"customer_id": "C0288", "name": "Paula Torres", "email": "paula.torres288@example.com", "country": "US", "signup_date": "2025-03-19", "is_active": "1"}
+{"customer_id": "C0289", "name": "Andrés López", "email": "andres.lopez289@example.com", "country": "US", "signup_date": "2025-06-11", "is_active": "yes"}
+{"customer_id": "C0290", "name": "Luis Rojas", "email": "luis.rojas290@example.com", "country": "AR", "signup_date": "2023-07-21", "is_active": "N"}
+{"customer_id": "C0291", "name": "Jorge Castro", "email": "jorge.castro291@example.com", "country": "US", "signup_date": "not available", "is_active": "false"}
+{"customer_id": "C0292", "name": "Elena Torres", "email": "ELENA.TORRES292@EXAMPLE.COM", "country": "CL", "signup_date": "2025-08-04", "is_active": "1"}
+{"customer_id": "C0293", "name": "Diego Silva", "email": "diego.silva293@example.com", "country": "AR", "signup_date": "2025-01-09", "is_active": "true"}
+{"customer_id": "C0294", "name": "Camila Ramírez", "email": "camila.ramirez294@example.com", "country": "CO", "signup_date": "2025-05-05", "is_active": "1"}
+{"customer_id": "C0295", "name": "Mateo Sánchez", "email": "mateo.sanchez295@example.com", "country": "ES", "signup_date": "2025-02-09", "is_active": "false"}
+{"customer_id": "C0296", "name": "Valentina Ortiz", "email": "valentina.ortiz296@example.com", "country": "MX", "signup_date": "2025-02-30", "is_active": "true"}
+{"customer_id": "C0297", "name": "Lucía Ortiz", "email": "lucia.ortiz297@example.com", "country": "PE", "signup_date": "2024-09-08", "is_active": "0"}
+{"customer_id": "C0298", "name": "Marta García", "email": "marta.garcia298@example.com", "country": "CO", "signup_date": "2025-05-26", "is_active": "yes"}
+{"customer_id": "C0299", "name": "Daniela Díaz", "email": "daniela.diaz299@example.com", "country": "Spain", "signup_date": "2023-10-30", "is_active": "Y"}
+{"customer_id": "C0300", "name": "  Luis Sánchez  ", "email": "luis.sanchez300@example.com", "country": "AR", "signup_date": "2024-03-18", "is_active": "0"}
+{"customer_id": "C0128", "name": "Diego Castro", "email": "diego.castro128@mail.example.com", "country": "AR", "signup_date": "2024-03-11", "is_active": "0"}
+{"customer_id": "C0153", "name": "Daniela Ramírez", "email": "daniela.ramirez153@mail.example.com", "country": "AR", "signup_date": "2024-10-10", "is_active": "false"}
+{"customer_id": "C0138", "name": "Ana Flores", "email": "ana.flores138@mail.example.com", "country": "CO", "signup_date": "2024-09-08", "is_active": "0"}
+{"customer_id": "C0005", "name": "Elena Ortiz", "email": "elena.ortiz5@mail.example.com", "country": "US", "signup_date": "2025-12-26", "is_active": "yes"}
+{"customer_id": "C0162", "name": "Ana Rojas", "email": "ana.rojas162@mail.example.com", "country": "US", "signup_date": "2024-06-25", "is_active": "0"}
+{"customer_id": "C0132", "name": "Paula Pérez", "email": "paula.perez132@mail.example.com", "country": "CO", "signup_date": "2025-04-19", "is_active": "no"}
+{"customer_id": "C0148", "name": "Paula Martínez", "email": "paula.martinez148@mail.example.com", "country": "PE", "signup_date": "2025-05-07", "is_active": "Y"}
+{"customer_id": "C0062", "name": "Luis García", "email": "luis.garcia62@mail.example.com", "country": "CO", "signup_date": "2023-11-04", "is_active": "yes"}
+{"customer_id": "C0184", "name": "Luis Gómez", "email": "luis.gomez184@mail.example.com", "country": "US", "signup_date": "2025-11-05", "is_active": "Y"}
+{"customer_id": "C0037", "name": "Diego Pérez", "email": "diego.perez37@mail.example.com", "country": "PE", "signup_date": "2024-08-22", "is_active": "no"}
